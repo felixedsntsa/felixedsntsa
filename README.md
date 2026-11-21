@@ -2,16 +2,11 @@
 
 ### i'm Felix Edna Santosa
 
-## 📊 GitHub Stats
-![](https://github-readme-stats-eight-theta.vercel.app/api?username=felixedsntsa&show_icons=true&theme=algolia&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=felixedsntsa&theme=algolia&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=felixedsntsa&theme=algolia&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
 ![GitHub Snake Dark](https://github.com/felixedsntsa/snk/raw/output/github-snake-dark.svg?palette=github-dark)
 
 ## 📫 Get in Touch
 - Email: [felixednasantosa@gmail.com](mailto:felixednasantosa@gmail.com)
-- LinkedIn: [linkedin.com/in/felixsntsa](https://linkedin.com/in/felix-edna-santosa-1baa452a6)
+- Instagram: [instagram.com/in/felixsntsa](https://instagram.com/felixsntsa)
 
 > "Progress over perfection."
 
