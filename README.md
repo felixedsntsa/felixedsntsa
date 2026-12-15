@@ -2,7 +2,7 @@
 
 # Felix Edna Santosa
 
-**Full-Stack Developer · UI/UX Design**
+**Full-Stack Developer · UI/UX Designer**
 
 Building thoughtful web experiences with a focus on usable interfaces, maintainable applications, and continuous improvement.
 
@@ -24,9 +24,6 @@ I'm a developer interested in building web applications from interface to backen
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=felixedsntsa&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Felix's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=felixedsntsa&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages" />
-
 <img src="https://streak-stats.demolab.com?user=felixedsntsa&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 
 </div>
@@ -39,6 +36,6 @@ I'm a developer interested in building web applications from interface to backen
 
 <div align="center">
 
-*“Progress over perfection.”*
+*“I wonder if anything will ever change? will that day ever come?”*
 
 </div>
